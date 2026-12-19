@@ -61,7 +61,8 @@
 .invoice-actions>p{font-size:.85rem;color:var(--purple);flex-basis:100%}
 @media(max-width:760px){.purchase-editor-layout{grid-template-columns:1fr;gap:18px}.invoice-preview{position:static}.purchase-dialog{padding:16px}.purchase-invoice{padding:18px}.invoice-ref strong{font-size:.72rem}.invoice-actions>button{flex-basis:auto}}
 @media print{
- @page{size:A4;margin:15mm}
+ @page{size:A4;margin:0}
+ body{padding:15mm!important;margin:0!important}
  :root,body{background:#fff!important;color:#221b35!important}
  .shell{display:block!important;min-height:0!important}
  .shell>.sidebar,.shell>main,.shell>.toast,.invoice-actions,.invoice-controls{display:none!important}
